@@ -1,0 +1,11 @@
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.BL\bin\Debug\net8.0\Projet.BL.deps.json
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.BL\bin\Debug\net8.0\Projet.BL.dll
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.BL\bin\Debug\net8.0\Projet.BL.pdb
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.BL\obj\Debug\net8.0\Projet.BL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.BL\obj\Debug\net8.0\Projet.BL.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.BL\obj\Debug\net8.0\Projet.BL.AssemblyInfo.cs
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.BL\obj\Debug\net8.0\Projet.BL.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.BL\obj\Debug\net8.0\Projet.BL.dll
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.BL\obj\Debug\net8.0\refint\Projet.BL.dll
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.BL\obj\Debug\net8.0\Projet.BL.pdb
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.BL\obj\Debug\net8.0\ref\Projet.BL.dll

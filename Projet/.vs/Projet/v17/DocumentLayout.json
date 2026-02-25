@@ -1,0 +1,285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E032FD-FF73-488B-B81B-2CEA9B302697}|Projet.DAL\\Projet.DAL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.dal\\projetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5E032FD-FF73-488B-B81B-2CEA9B302697}|Projet.DAL\\Projet.DAL.csproj|solutionrelative:projet.dal\\projetdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ProjetDB/True/SqlTable/dbo.Creatures.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\entities\\redpotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\entities\\redpotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\entities\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\entities\\bug.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\entities\\bug.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\entities\\bzzfly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\entities\\bzzfly.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\entities\\grandschtroumpf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\entities\\grandschtroumpf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\entities\\forest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\entities\\forest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\entities\\schtroumpf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\entities\\schtroumpf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\entities\\creature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\entities\\creature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\entities\\berry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\entities\\berry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\entities\\spider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\entities\\spider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\entities\\bluepotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\entities\\bluepotion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ProjetDB/True/SqlTable/dbo.Items.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.bl\\projet.bl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D0AD4C94-D684-4D09-A24F-A73DB05BCCA0}|Projet.BL\\Projet.BL.csproj|solutionrelative:projet.bl\\projet.bl.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E032FD-FF73-488B-B81B-2CEA9B302697}|Projet.DAL\\Projet.DAL.csproj|c:\\users\\user\\desktop\\2 info\\s2\\.net\\projet\\projet\\projet.dal\\projet.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E5E032FD-FF73-488B-B81B-2CEA9B302697}|Projet.DAL\\Projet.DAL.csproj|solutionrelative:projet.dal\\projet.dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.Creatures [Donn\u00E9es]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ProjetDB/True/SqlTable/dbo.Creatures.sql",
+              "ToolTip": "dbo.Creatures [Donn\u00E9es]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-25T09:06:18.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bug.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Bug.cs",
+              "RelativeDocumentMoniker": "Projet.BL\\Entities\\Bug.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Bug.cs",
+              "RelativeToolTip": "Projet.BL\\Entities\\Bug.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:19:03.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BzzFly.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\BzzFly.cs",
+              "RelativeDocumentMoniker": "Projet.BL\\Entities\\BzzFly.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\BzzFly.cs",
+              "RelativeToolTip": "Projet.BL\\Entities\\BzzFly.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:22:43.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Item.cs",
+              "RelativeDocumentMoniker": "Projet.BL\\Entities\\Item.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Item.cs",
+              "RelativeToolTip": "Projet.BL\\Entities\\Item.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:26:18.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RedPotion.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\RedPotion.cs",
+              "RelativeDocumentMoniker": "Projet.BL\\Entities\\RedPotion.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\RedPotion.cs",
+              "RelativeToolTip": "Projet.BL\\Entities\\RedPotion.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:29:40.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Forest.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Forest.cs",
+              "RelativeDocumentMoniker": "Projet.BL\\Entities\\Forest.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Forest.cs",
+              "RelativeToolTip": "Projet.BL\\Entities\\Forest.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:31:35.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GrandSchtroumpf.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\GrandSchtroumpf.cs",
+              "RelativeDocumentMoniker": "Projet.BL\\Entities\\GrandSchtroumpf.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\GrandSchtroumpf.cs",
+              "RelativeToolTip": "Projet.BL\\Entities\\GrandSchtroumpf.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:14:34.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Schtroumpf.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Schtroumpf.cs",
+              "RelativeDocumentMoniker": "Projet.BL\\Entities\\Schtroumpf.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Schtroumpf.cs",
+              "RelativeToolTip": "Projet.BL\\Entities\\Schtroumpf.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:08:24.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProjetDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.DAL\\ProjetDbContext.cs",
+              "RelativeDocumentMoniker": "Projet.DAL\\ProjetDbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.DAL\\ProjetDbContext.cs",
+              "RelativeToolTip": "Projet.DAL\\ProjetDbContext.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T00:12:08.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Creature.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Creature.cs",
+              "RelativeDocumentMoniker": "Projet.BL\\Entities\\Creature.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Creature.cs",
+              "RelativeToolTip": "Projet.BL\\Entities\\Creature.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:03:53.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Berry.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Berry.cs",
+              "RelativeDocumentMoniker": "Projet.BL\\Entities\\Berry.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Berry.cs",
+              "RelativeToolTip": "Projet.BL\\Entities\\Berry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:28:53.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Spider.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Spider.cs",
+              "RelativeDocumentMoniker": "Projet.BL\\Entities\\Spider.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\Spider.cs",
+              "RelativeToolTip": "Projet.BL\\Entities\\Spider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:21:20.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "dbo.Items.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ProjetDB/True/SqlTable/dbo.Items.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ProjetDB/True/SqlTable/dbo.Items.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-02-25T07:51:37.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Projet.BL.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Projet.BL.csproj",
+              "RelativeDocumentMoniker": "Projet.BL\\Projet.BL.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Projet.BL.csproj",
+              "RelativeToolTip": "Projet.BL\\Projet.BL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T00:11:57.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BluePotion.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\BluePotion.cs",
+              "RelativeDocumentMoniker": "Projet.BL\\Entities\\BluePotion.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.BL\\Entities\\BluePotion.cs",
+              "RelativeToolTip": "Projet.BL\\Entities\\BluePotion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T23:30:30.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Projet.DAL.csproj",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.DAL\\Projet.DAL.csproj",
+              "RelativeDocumentMoniker": "Projet.DAL\\Projet.DAL.csproj",
+              "ToolTip": "C:\\Users\\user\\Desktop\\2 Info\\S2\\.net\\projet\\Projet\\Projet.DAL\\Projet.DAL.csproj",
+              "RelativeToolTip": "Projet.DAL\\Projet.DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-25T00:11:38.013Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

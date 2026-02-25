@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\bin\Debug\net8.0\Projet.DAL.deps.json
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\bin\Debug\net8.0\Projet.DAL.runtimeconfig.json
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\bin\Debug\net8.0\Projet.DAL.dll
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\bin\Debug\net8.0\Projet.DAL.pdb
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\bin\Debug\net8.0\Projet.BL.dll
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\bin\Debug\net8.0\Projet.BL.pdb
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\obj\Debug\net8.0\Projet.DAL.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\obj\Debug\net8.0\Projet.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\obj\Debug\net8.0\Projet.DAL.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\obj\Debug\net8.0\Projet.DAL.AssemblyInfo.cs
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\obj\Debug\net8.0\Projet.DAL.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\obj\Debug\net8.0\Projet.DAL.csproj.Up2Date
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\obj\Debug\net8.0\Projet.DAL.dll
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\obj\Debug\net8.0\refint\Projet.DAL.dll
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\obj\Debug\net8.0\Projet.DAL.pdb
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\obj\Debug\net8.0\Projet.DAL.genruntimeconfig.cache
+C:\Users\user\Desktop\2 Info\S2\.net\projet\Projet\Projet.DAL\obj\Debug\net8.0\ref\Projet.DAL.dll
